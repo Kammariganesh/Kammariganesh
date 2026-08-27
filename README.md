@@ -1,16 +1,66 @@
-## Hi there 👋
+# 👋 Hi, I'm Ganesh
 
-<!--
-**Kammariganesh/Kammariganesh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🚀 Aspiring Full Stack Developer | Python | SQL | Web Development
 
-Here are some ideas to get you started:
+## 💫 About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* 🐍 Currently learning Python and Full Stack Development
+* 💻 Building real-world projects using Python
+* 🗄️ Interested in SQL and database development
+* 🌱 Continuously improving my coding skills
+* 🚀 Looking for opportunities to grow as a Software Developer
+
+## 🛠️ Tech Stack
+
+<table>
+<tr>
+<td width="50%">
+
+### 💻 Programming Languages
+
+<img src="https://skillicons.dev/icons?i=python,html,css,js" />
+
+</td>
+
+<td width="50%">
+
+### 📚 Frameworks & Libraries
+
+<img src="https://skillicons.dev/icons?i=django,bootstrap" />
+
+</td>
+</tr>
+
+<tr>
+<td width="50%">
+
+### 🗄️ Databases
+
+<img src="https://skillicons.dev/icons?i=mysql" />
+
+</td>
+
+<td width="50%">
+
+### 🧰 Tools & Platforms
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode" />
+
+</td>
+</tr>
+</table>
+
+## 🌐 Let's Connect
+
+
+<a href="https://www.linkedin.com/in/kammariganesh" target="_blank">
+  <img src="https://img.shields.io/badge/LinkedIn-Profile-blue?logo=linkedin&logoColor=white" />
+</a>
+
+<a href="mailto:kammariganesh777@gmail.com">
+  <img src="https://img.shields.io/badge/Email-Contact-red?logo=gmail&logoColor=white" />
+</a>
+
+
+
+
